@@ -14,6 +14,12 @@ Opening the menu, you are presented with an animations creation menu. You will h
 
 This primary Roll Option works like a predicate. If you have an animation for `item:base:shortsword` with two animations inside, the two animations inside will act as if they had a predicate of `["item:base:shortsword", "...other-predicates-inside"]`.
 
+Once created, you will have the option to create a New Child Animation. There is no limit for the amount.
+
+Inside, you will be able to set:
+- The Animation **Preset**, which is a basic template for the animation to be set.
+  - While the names of the presets should be self-explanatory, it is worth mentioning that On Token plays animations directly on the token without any stretching or travel. This means this template is best for effects and conditions.
+
 ## Module Extensions
 
 Modules can also extend the existing animations in PF2e Graphics by providing a JSON file path in its `module.json` file.

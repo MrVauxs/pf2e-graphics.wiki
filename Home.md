@@ -1,7 +1,6 @@
-Welcome to the `pf2e-graphics` wiki!
+## Index
 
-> [!note]
-> - [Animations](https://github.com/MrVauxs/pf2e-graphics/wiki/Animations)
-> - Token Images
-> - Contributing
+- [Animations](https://github.com/MrVauxs/pf2e-graphics/wiki/Animations)
+- Token Images
+- Contributing
 

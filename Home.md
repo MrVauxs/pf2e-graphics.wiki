@@ -3,5 +3,5 @@
 - [Animations](https://github.com/MrVauxs/pf2e-graphics/wiki/Animations)
 - [Settings](https://github.com/MrVauxs/pf2e-graphics/wiki/Settings)
 - Token Images
-- Contributing
+- [Contributing](https://github.com/MrVauxs/pf2e-graphics/wiki/Contributing)
 

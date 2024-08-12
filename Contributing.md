@@ -13,11 +13,12 @@ A recommended text editor is [VSCode](https://code.visualstudio.com/) as it has 
 When designing a new animation, please make sure the following things are true:
 
 - The animation uses JB2A assets or in-house assets with proper licensing.
-- When designing an animation for auras or an effect, make sure to give alternatives for lower performance machines. This can include having the animation only trigger at the beginning of one's turn, instead of being always on. 
-  - Only the `High` performance setting can have perpetual complex animations.
+- When designing an animation for auras or an effect, make sure to give alternatives for lower performance machines. This can include having the animation only trigger at the beginning of one's turn, instead of being always on. Review the Settings page for expectations of each setting.
+  - Only the `High` performance setting can have complex (2+ files) animations that last forever.
   - This rule can be omitted for effects with short durations, or that consist of only one file (ex. _Spell Effect: Shield_).
 
-Animations options are based on Sequencer functions, which can be reviewed [here](https://fantasycomputer.works/FoundryVTT-Sequencer/#/). There are some special properties available in the options object as well, that are explained in the JSON Schema. 
+> [!important]
+> Animations options are based on Sequencer functions, which can be reviewed [here](https://fantasycomputer.works/FoundryVTT-Sequencer/#/). There are some special properties available in the options object as well, that are explained in the JSON Schema. 
 
 ## Forking and Cloning Repository
 

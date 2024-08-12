@@ -2,9 +2,22 @@
 
 This page goes over how to set up the dev environment and general guidelines as to making new default animations.
 
-## Animations
+## Contributing Animations
 
 All animations can be found in the [`animations/`](https://github.com/MrVauxs/pf2e-graphics/tree/main/animations) folder. They are plain JSON files that get concatenated when the module is compiled.
+
+A recommended text editor is [VSCode](https://code.visualstudio.com/) as it has JSON Schema integration, allowing you to be given code suggestions.
+
+### Designing an Animation
+
+When designing a new animation, please make sure the following things are true:
+
+- The animation uses JB2A assets or in-house assets with proper licensing.
+- When designing an animation for auras or an effect, make sure to give alternatives for lower performance machines. This can include having the animation only trigger at the beginning of one's turn, instead of being always on. 
+  - Only the `High` performance setting can have perpetual complex animations.
+  - This rule can be omitted for effects with short durations, or that consist of only one file (ex. _Spell Effect: Shield_).
+
+Animations options are based on Sequencer functions, which can be reviewed [here](https://fantasycomputer.works/FoundryVTT-Sequencer/#/). There are some special properties available in the options object as well, that are explained in the JSON Schema. 
 
 ## Forking and Cloning Repository
 

@@ -20,6 +20,12 @@ When designing a new animation, please make sure the following things are true:
 > [!important]
 > Animations options are based on Sequencer functions, which can be reviewed [here](https://fantasycomputer.works/FoundryVTT-Sequencer/#/). There are some special properties available in the options object as well, that are explained in the JSON Schema. 
 
+### Contents
+
+`contents` is an important time-saver when it comes to creating animations. A `contents` array is a list of child animations that inherit everything in the above parent. If a child has the same property listed, it overrides the parents instead. 
+
+So a practical example is as follows, an object of `{ a: 1, contents: [ { b: 2 }, { c: 3 } ]` will be turned into `[{ a: 1, b: 2 }, { a: 1, c: 3 }]`.
+
 ## Forking and Cloning Repository
 
 On how to contribute to GitHub Projects in general, I recommend reading GitHubs [Contributing to a Project](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project) page.

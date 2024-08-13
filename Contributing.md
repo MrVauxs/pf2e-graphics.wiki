@@ -24,7 +24,14 @@ When designing a new animation, please make sure the following things are true:
 
 `contents` is an important time-saver when it comes to creating animations. A `contents` array is a list of child animations that inherit everything in the above parent. If a child has the same property listed, it overrides the parents instead. 
 
-So a practical example is as follows, an object of `{ a: 1, contents: [ { b: 2 }, { c: 3 } ]` will be turned into `[{ a: 1, b: 2 }, { a: 1, c: 3 }]`.
+So a practical example is as follows, an object of 
+```json
+{ "a": 1, "contents": [ { "b": 2 }, { "c": 3 } ] }
+``` 
+will be turned into 
+```json
+[ { "a": 1, "b": 2 }, { "a": 1, "c": 3 } ]
+```
 
 ## Forking and Cloning Repository
 

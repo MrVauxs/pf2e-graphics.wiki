@@ -33,6 +33,10 @@ will be turned into
 [ { "a": 1, "b": 2 }, { "a": 1, "c": 3 } ]
 ```
 
+### Triggers
+
+Certain triggers have important caveats. If you want to make a Template preset animation for example, you must use `Template Placed` trigger, as it is the only trigger that provides actual templates to the animation backend. Everything else sends _tokens_ and thus would result in wrong animations. It is worth checking what data is provided to you when placing a template or using an activity by using Dev Mode.
+
 ## Forking and Cloning Repository
 
 On how to contribute to GitHub Projects in general, I recommend reading GitHubs [Contributing to a Project](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project) page.

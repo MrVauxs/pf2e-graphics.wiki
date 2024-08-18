@@ -35,7 +35,10 @@ will be turned into
 
 ### Triggers
 
-Certain triggers have important caveats. If you want to make a Template preset animation for example, you must use `Template Placed` trigger, as it is the only trigger that provides actual templates to the animation backend. Everything else sends _tokens_ and thus would result in wrong animations. It is worth checking what data is provided to you when placing a template or using an activity by using Dev Mode.
+Certain triggers have important caveats. 
+
+- If you want to make a Template preset animation for example, you must use `Template Placed` trigger, as it is the only trigger that provides actual templates to the animation backend. Everything else sends _tokens_ and thus would result in wrong animations. It is worth checking what data is provided to you when placing a template or using an activity by using Dev Mode.
+- Modifiers Matter trigger is an unique trigger that only works with the [PF2e Modifiers Matter](https://foundryvtt.com/packages/pf2e-modifiers-matter) module enabled. The roll options provided are the triggering items (`item.getRollOptions()`) and `significance:essential`, `significance:helpful`, `significance:hurtful`, or `significance:detrimental`.
 
 ## Forking and Cloning Repository
 

@@ -16,12 +16,40 @@ This primary Roll Option works like a predicate. If you have an animation for `i
 
 Once created, you will have the option to create a New Child Animation. There is no limit for the amount.
 
-Inside, you will be able to set a:
-- **Preset**, which is a basic template for the animation to be set.
-  - While the names of the presets should be self-explanatory, it is worth mentioning that On Token plays animations directly on the token without any stretching or travel. This means this template is best for effects and conditions.
-- **Trigger**, what should prompt the animations. Besides self-descriptive ones, these also include:
-  - _Toggle_, which triggers whenever a rule element changes. It is recommended when making a `toggle` animation to not only set the predicate to whatever roll option you are looking for, but also the slug of the feat you are animating. Ex. [`feat:slug:trap-finder`](https://github.com/MrVauxs/pf2e-graphics/blob/73a9eaeefb164315e343e89fd42330a9e641205a/animations/animations.json#L2)
-  - 'Use' Effect, whenever you send a message with the "Use" button in the character sheet.
+Inside, you will be able to set:
+
+## Preset
+
+| Trigger | Description |
+| :-------: | ----------- |
+| Ranged | |
+| Melee | |
+| On Token | |
+| Template | |
+| Macro | |
+
+## Trigger
+
+| Trigger | Description |
+| :-------: | ----------- |
+| Attack Roll | |
+| Damage Roll | |
+| Template Place | |
+| Spell Cast | |
+| Toggle  | Triggers whenever a rule element changes. It is recommended when making a `toggle` animation to not only set the predicate to whatever roll option you are looking for, but also the slug of the feat you are animating. Ex. [`feat:slug:trap-finder`](https://github.com/MrVauxs/pf2e-graphics/blob/73a9eaeefb164315e343e89fd42330a9e641205a/animations/animations.json#L2) |
+| Effect Granted | |
+| 'Use' Effect | When you send a message with the "Use" button. |
+| Start of Turn | |
+| End of Turn | |
+| Damage Taken | |
+| Saving Throw | |
+| Check | |
+| Skill Check | |
+| Flat Check | |
+| Initiative Roll | |
+| Perception Roll | |
+| Counteract Check | |
+| [Modifiers Matter](https://github.com/shemetz/pf2e-modifiers-matter?tab=readme-ov-file#integration-with-other-modules) | |
 
 ## Module Extensions
 

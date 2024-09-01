@@ -33,7 +33,7 @@
 
 ## Module Extensions
 
-Modules can also extend the existing animations in PF2e Graphics by providing a JSON file path in its `module.json` file.
+Modules can extend the existing animations in PF2e Graphics by providing a JSON file path in its `module.json` file.
 
 This path shall be stored in a `pf2e-graphics` flag, as below:
 ```json
